@@ -1,0 +1,61 @@
+name: roadsos
+description: RoadSoS — Road accident emergency response app. Locate. Alert. Guide.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Firebase (compatible with Dart 3.3.x)
+  firebase_core: ^2.27.2
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_messaging: ^14.9.4
+
+  # Maps & Location
+  google_maps_flutter: ^2.6.1
+  geolocator: ^11.1.0
+  geocoding: ^2.1.1
+
+  # SMS & Communication
+  url_launcher: ^6.3.1
+  permission_handler: ^10.4.5
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+
+  # Network
+  dio: ^5.4.3
+  connectivity_plus: ^5.0.2
+
+  # UI Components
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+
+  # Utilities
+  uuid: ^4.4.0
+  logger: ^2.3.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/first_aid_library.json
+    - assets/images/
+    - assets/icons/
