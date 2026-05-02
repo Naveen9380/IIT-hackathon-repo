@@ -4,7 +4,6 @@
 // ============================================================
 
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../features/home/screens/home_screen.dart';
 import '../../features/map/screens/map_screen.dart';

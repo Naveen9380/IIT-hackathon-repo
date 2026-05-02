@@ -10,7 +10,6 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/constants/app_constants.dart';
 import '../../../core/utils/providers.dart';
 import '../../../core/utils/app_router.dart';
-import '../../../data/models/models.dart';
 
 // First aid steps keyed by severity
 const _firstAid = {
