@@ -7,8 +7,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import '../../data/models/models.dart';
 import '../services/local_storage_service.dart';
+import '../services/emergency_alert_service.dart';
 
-// ── Local Storage ─────────────────────────────────────────
+// ── Services ─────────────────────────────────────────
+final emergencyAlertServiceProvider = Provider<EmergencyAlertService>((ref) {
+  return EmergencyAlertService();
+});
 final localStorageProvider = Provider<LocalStorageService>((ref) {
   return LocalStorageService.instance;
 });

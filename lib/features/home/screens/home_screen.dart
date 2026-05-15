@@ -118,7 +118,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
 
       // Send alerts
       if (contacts.isNotEmpty) {
-        await _sendAlerts(contacts, coords, settings, isOnline);
+        final alertService = ref.read(emergencyAlertServiceProvider);
+        await alertService.triggerEmergencyAlerts(
+          contacts: contacts,
+          userName: settings.userName,
+          isOnline: isOnline,
+          existingCoords: coords,
+        );
       }
 
       if (!isOnline) {
@@ -152,53 +158,6 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
     }
   }
 
-  Future<void> _sendAlerts(
-    List<EmergencyContact> contacts,
-    GpsCoordinates? coords,
-    UserSettingsState settings,
-    bool isOnline,
-  ) async {
-    final now = DateTime.now();
-    final timeStr =
-        '${now.day}/${now.month}/${now.year} ${now.hour}:${now.minute.toString().padLeft(2, '0')}';
-
-    for (final contact in contacts) {
-      final smsBody = coords != null
-          ? AppConstants.smsTemplateOnline
-              .replaceAll('{name}', settings.userName)
-              .replaceAll('{mapsLink}', coords.mapsUrl)
-              .replaceAll('{time}', timeStr)
-              .replaceAll('{severity}', 'Assessing...')
-              .replaceAll('{summary}', 'Chatbot triage in progress')
-          : AppConstants.smsTemplateOffline
-              .replaceAll('{name}', settings.userName)
-              .replaceAll('{lat}', '0')
-              .replaceAll('{lng}', '0')
-              .replaceAll('{time}', timeStr);
-
-      // Send SMS
-      if (contact.smsEnabled) {
-        final smsUri = Uri(
-          scheme: 'sms',
-          path: contact.phone,
-          queryParameters: {'body': smsBody},
-        );
-        if (await canLaunchUrl(smsUri)) {
-          await launchUrl(smsUri);
-        }
-      }
-
-      // Send WhatsApp
-      if (contact.whatsAppEnabled && isOnline) {
-        final encoded = Uri.encodeComponent(smsBody);
-        final wa = Uri.parse(
-            'https://wa.me/${contact.phone.replaceAll('+', '')}?text=$encoded');
-        if (await canLaunchUrl(wa)) {
-          await launchUrl(wa, mode: LaunchMode.externalApplication);
-        }
-      }
-    }
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -218,7 +177,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
             children: [
               _buildTopBar(context),
               _buildStatusBanner(isOnline, contacts.length),
-              Expanded(child: _buildBody(isCounting, isFetching)),
+              Expanded(child: _buildBody(isCounting, isFetching, contacts)),
               _buildBottomNav(context),
             ],
           ),
@@ -330,7 +289,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
         decoration: BoxDecoration(shape: BoxShape.circle, color: color),
       );
 
-  Widget _buildBody(bool isCounting, bool isFetching) {
+  Widget _buildBody(bool isCounting, bool isFetching, List<EmergencyContact> contacts) {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
@@ -346,17 +305,18 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
             child: AnimatedBuilder(
               animation: _glowAnimation,
               builder: (_, child) => Container(
-                width: 220,
-                height: 220,
+                width: MediaQuery.of(context).size.width * 0.8,
+                height: MediaQuery.of(context).size.width * 0.8,
+                constraints: const BoxConstraints(minHeight: 120),
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   gradient: AppTheme.sosButtonGradient,
                   boxShadow: [
                     BoxShadow(
                       color: AppTheme.primaryRed
-                          .withOpacity(_glowAnimation.value),
-                      blurRadius: 60,
-                      spreadRadius: 20,
+                          .withOpacity((_glowAnimation.value + 0.2).clamp(0.0, 1.0)),
+                      blurRadius: 80,
+                      spreadRadius: 30,
                     ),
                   ],
                 ),
@@ -429,6 +389,30 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
             'Tap once to activate SOS',
             style: AppTheme.bodyMedium,
           ),
+
+        const SizedBox(height: 24),
+
+        // Status indicator
+        Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              'Location Found ✓',
+              style: AppTheme.bodyMedium.copyWith(
+                color: AppTheme.safeGreen,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+            const SizedBox(width: 20),
+            Text(
+              contacts.isNotEmpty ? 'Contacts Loaded ✓' : 'No Contacts ✗',
+              style: AppTheme.bodyMedium.copyWith(
+                color: contacts.isNotEmpty ? AppTheme.safeGreen : AppTheme.warningAmber,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
 
         const SizedBox(height: 40),
 

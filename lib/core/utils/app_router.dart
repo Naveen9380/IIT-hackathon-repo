@@ -9,7 +9,7 @@ import '../../features/home/screens/home_screen.dart';
 import '../../features/map/screens/map_screen.dart';
 import '../../features/chatbot/screens/chatbot_screen.dart';
 import '../../features/contacts/screens/contacts_screen.dart';
-import '../../features/first_aid/screens/first_aid_screen.dart';
+import '../../features/offline/first_aid_screen.dart';
 import '../../features/settings/screens/settings_screen.dart';
 import '../../features/home/screens/onboarding_screen.dart';
 import '../../features/map/screens/emergency_details_screen.dart';

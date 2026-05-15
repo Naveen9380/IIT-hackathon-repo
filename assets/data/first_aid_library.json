@@ -1,208 +1,142 @@
 [
   {
-    "id": "1",
+    "id": "fa_unconscious_01",
     "category": "unconscious_victim",
     "title": "Unconscious Victim",
     "title_hi": "बेहोश पीड़ित",
     "steps": [
-      "Check for response — call their name loudly, tap shoulders",
-      "Call 108 immediately or ask a bystander to call while you help",
-      "Open the airway — tilt head back gently, lift the chin",
-      "Check for breathing — look at chest, listen, feel for breath (10 seconds)",
-      "If NOT breathing — start CPR immediately (30 compressions, 2 breaths)",
-      "If breathing — place in Recovery Position (on side, head tilted back)",
-      "Do NOT give food or water to an unconscious person",
-      "Do NOT leave the victim alone — stay until ambulance arrives"
+      "1. Check the scene for danger before approaching the victim.",
+      "2. Tap the victim's shoulder and shout, 'Are you okay?' to check for responsiveness.",
+      "3. If there is no response, call for emergency medical help immediately (108).",
+      "4. Open the airway by gently tilting the head back and lifting the chin.",
+      "5. Check for breathing for no more than 10 seconds. Look for chest movement, listen for breath sounds, and feel for breath on your cheek.",
+      "6. If the victim is not breathing, begin CPR with 30 chest compressions followed by 2 rescue breaths.",
+      "7. If the victim is breathing but unconscious, place them in the recovery position (on their side).",
+      "8. Stay with the victim and monitor their breathing until help arrives."
     ],
     "steps_hi": [
-      "प्रतिक्रिया जाँचें — नाम पुकारें, कंधे थपथपाएं",
-      "तुरंत 108 पर कॉल करें",
-      "वायुमार्ग खोलें — सिर पीछे झुकाएं, ठुड्डी उठाएं",
-      "श्वास जाँचें — 10 सेकंड देखें, सुनें, महसूस करें",
-      "श्वास नहीं है — तुरंत CPR शुरू करें",
-      "श्वास है — रिकवरी पोजिशन में रखें",
-      "बेहोश व्यक्ति को खाना-पानी न दें",
-      "अकेला न छोड़ें"
+      "1. पीड़ित के पास जाने से पहले खतरे के लिए दृश्य की जाँच करें।",
+      "2. पीड़ित के कंधे को थपथपाएं और चिल्लाएं, 'क्या आप ठीक हैं?' प्रतिक्रिया के लिए जाँच करने के लिए।",
+      "3. यदि कोई प्रतिक्रिया नहीं है, तो तुरंत आपातकालीन चिकित्सा सहायता (108) के लिए कॉल करें।",
+      "4. सिर को धीरे से पीछे की ओर झुकाकर और ठुड्डी को उठाकर वायुमार्ग खोलें।",
+      "5. 10 सेकंड से अधिक समय तक सांस लेने की जाँच न करें। छाती की गति की तलाश करें, सांस की आवाजें सुनें, और अपने गाल पर सांस महसूस करें।",
+      "6. यदि पीड़ित सांस नहीं ले रहा है, तो 30 छाती के संकुचन के बाद 2 बचाव सांसों के साथ सीपीआर शुरू करें।",
+      "7. यदि पीड़ित सांस ले रहा है लेकिन बेहोश है, तो उन्हें रिकवरी स्थिति (उनकी तरफ) में रखें।",
+      "8. पीड़ित के साथ रहें और मदद आने तक उनके सांस लेने की निगरानी करें।"
     ],
-    "urgency_note": "Call 108 FIRST. Do NOT move victim if spine injury suspected.",
+    "urgency_note": "If not breathing, start CPR immediately.",
     "requires_ambulance": true
   },
   {
-    "id": "2",
+    "id": "fa_bleeding_01",
     "category": "bleeding",
-    "title": "Heavy Bleeding",
-    "title_hi": "भारी रक्तस्राव",
+    "title": "Severe Bleeding",
+    "title_hi": "गंभीर रक्तस्राव",
     "steps": [
-      "Apply firm, direct pressure using a clean cloth or bandage",
-      "Do NOT remove the cloth — if soaked, add more on top",
-      "Elevate the injured limb above heart level if possible",
-      "Maintain steady pressure for at least 10 minutes without peeking",
-      "Do NOT apply tourniquet unless professionally trained to do so",
-      "Monitor for shock: pale/cold skin, rapid weak pulse, confusion",
-      "Call 108 immediately if bleeding doesn't slow after 10 minutes",
-      "Reassure the victim — panic increases heart rate and blood flow"
+      "1. Ensure your safety by wearing gloves if available to prevent infection.",
+      "2. Apply direct, firm pressure to the wound using a clean cloth, bandage, or clothing.",
+      "3. Maintain pressure continuously for at least 5-10 minutes without peeking to see if the bleeding has stopped.",
+      "4. If blood soaks through the cloth, add another layer on top; do not remove the original cloth.",
+      "5. Elevate the injured area above the level of the heart if possible, unless you suspect a fracture.",
+      "6. If severe bleeding cannot be controlled with direct pressure, apply a tourniquet 2-3 inches above the wound (not on a joint) as a last resort.",
+      "7. Keep the victim calm and still to lower their heart rate.",
+      "8. Seek immediate emergency medical assistance."
     ],
     "steps_hi": [
-      "साफ कपड़े से सीधा मजबूत दबाव लगाएं",
-      "कपड़ा न हटाएं — भीग जाए तो ऊपर और लगाएं",
-      "घायल अंग को दिल से ऊपर उठाएं",
-      "10 मिनट तक लगातार दबाव रखें",
-      "108 पर कॉल करें अगर खून नहीं रुक रहा"
+      "1. संक्रमण को रोकने के लिए यदि उपलब्ध हो तो दस्ताने पहनकर अपनी सुरक्षा सुनिश्चित करें।",
+      "2. एक साफ कपड़े, पट्टी, या कपड़ों का उपयोग करके घाव पर सीधा, दृढ़ दबाव डालें।",
+      "3. यह देखने के लिए कि क्या रक्तस्राव रुक गया है, बिना झांके कम से कम 5-10 मिनट तक लगातार दबाव बनाए रखें।",
+      "4. यदि कपड़े के माध्यम से खून भीगता है, तो ऊपर एक और परत जोड़ें; मूल कपड़े को न हटाएं।",
+      "5. यदि संभव हो तो घायल क्षेत्र को हृदय के स्तर से ऊपर उठाएं, जब तक कि आपको फ्रैक्चर का संदेह न পরিচ हो।",
+      "6. यदि सीधे दबाव से गंभीर रक्तस्राव को नियंत्रित नहीं किया जा सकता है, तो अंतिम उपाय के रूप में घाव से 2-3 इंच ऊपर (जोड़ पर नहीं) एक टूर्निकेट लागू करें।",
+      "7. पीड़ित को शांत रखें और उनकी हृदय गति को कम करने के लिए स्थिर रखें।",
+      "8. तत्काल आपातकालीन चिकित्सा सहायता लें।"
     ],
-    "urgency_note": "If blood soaks through repeatedly, this is life-threatening. Call 108.",
+    "urgency_note": "Severe bleeding can cause shock. Apply pressure continuously.",
     "requires_ambulance": true
   },
   {
-    "id": "3",
-    "category": "cardiac_arrest",
-    "title": "Cardiac Arrest / CPR",
-    "title_hi": "हृदयाघात / CPR",
-    "steps": [
-      "Call 108 immediately — shout for help — every second matters",
-      "Lay victim flat on their back on a firm surface",
-      "Kneel beside the victim, place heel of hand on CENTER of chest",
-      "Place other hand on top, fingers interlaced, arms straight",
-      "Push DOWN hard and fast — depth 5-6 cm, 100-120 times per minute",
-      "Allow chest to fully rise between each compression",
-      "After 30 compressions: tilt head, lift chin, give 2 rescue breaths",
-      "Repeat 30:2 cycle continuously until help arrives or victim responds"
-    ],
-    "steps_hi": [
-      "तुरंत 108 पर कॉल करें",
-      "पीड़ित को सख्त सतह पर सीधा लिटाएं",
-      "छाती के केंद्र पर हथेली रखें",
-      "जोर से और तेज दबाएं — 5-6 सेमी गहरा, 100-120 बार/मिनट",
-      "30 बार दबाएं फिर 2 सांसें दें",
-      "जब तक मदद न आए जारी रखें"
-    ],
-    "urgency_note": "Brain damage starts after 4 minutes without CPR. START NOW.",
-    "requires_ambulance": true
-  },
-  {
-    "id": "4",
+    "id": "fa_fractures_01",
     "category": "fractures",
-    "title": "Fractures / Broken Bones",
-    "title_hi": "फ्रैक्चर / टूटी हड्डी",
+    "title": "Fractures & Broken Bones",
+    "title_hi": "फ्रैक्चर और टूटी हड्डियां",
     "steps": [
-      "Do NOT attempt to straighten or set the broken bone",
-      "Immobilize the limb in position found — do not force movement",
-      "Create a splint using rigid material (stick, board) + cloth padding",
-      "Tie splint above AND below the fracture — not on it",
-      "Check circulation: pulse, warmth, sensation below fracture",
-      "Elevate the injured limb to reduce swelling if safe to do so",
-      "Apply ice wrapped in cloth — not directly on skin",
-      "Get victim to hospital — do not delay, especially for hip/spine"
+      "1. Do not move the injured person unless there is immediate danger to their life.",
+      "2. Stop any bleeding by applying pressure to the wound with a sterile bandage or clean cloth.",
+      "3. Immobilize the injured area. Do not try to realign the bone or push a bone that's sticking out back in.",
+      "4. If you have been trained, apply a splint to the area above and below the fracture to prevent movement.",
+      "5. Apply ice packs wrapped in cloth to the injured area for up to 20 minutes to reduce swelling.",
+      "6. Treat for shock by keeping the person calm, lying them down if possible, and covering them with a blanket.",
+      "7. Elevate the injured limb if it can be done safely and without causing further pain.",
+      "8. Call for emergency medical help, especially for suspected spinal, neck, or severe limb fractures."
     ],
     "steps_hi": [
-      "हड्डी सीधी करने की कोशिश न करें",
-      "अंग को जैसा है वैसे ही स्थिर करें",
-      "लकड़ी और कपड़े से स्प्लिंट बनाएं",
-      "फ्रैक्चर के ऊपर और नीचे बांधें — सीधे नहीं",
-      "अस्पताल ले जाएं"
+      "1. घायल व्यक्ति को तब तक न हिलाएं जब तक कि उसके जीवन को तत्काल खतरा न हो।",
+      "2. बाँझ पट्टी या साफ कपड़े से घाव पर दबाव डालकर किसी भी रक्तस्राव को रोकें।",
+      "3. घायल क्षेत्र को स्थिर करें। हड्डी को फिर से संरेखित करने या बाहर निकली हुई हड्डी को वापस धकेलने की कोशिश न करें।",
+      "4. यदि आपको प्रशिक्षित किया गया है, तो आंदोलन को रोकने के लिए फ्रैक्चर के ऊपर और नीचे के क्षेत्र में एक खपच्ची (स्प्लिंट) लगाएं।",
+      "5. सूजन को कम करने के लिए घायल क्षेत्र में 20 मिनट तक कपड़े में लिपटे बर्फ के पैक लगाएं।",
+      "6. व्यक्ति को शांत रखकर, यदि संभव हो तो उन्हें लिटाकर, और उन्हें कंबल से ढककर सदमे का इलाज करें।",
+      "7. घायल अंग को ऊपर उठाएं यदि ऐसा सुरक्षित रूप से और आगे दर्द पैदा किए बिना किया जा सकता है।",
+      "8. आपातकालीन चिकित्सा सहायता के लिए कॉल करें, विशेष रूप से संदिग्ध रीढ़, गर्दन, या गंभीर अंग फ्रैक्चर के लिए।"
     ],
-    "urgency_note": "Do NOT move victim if spine or hip fracture suspected — call 108.",
-    "requires_ambulance": false
+    "urgency_note": "Do NOT attempt to realign the bone.",
+    "requires_ambulance": true
   },
   {
-    "id": "5",
+    "id": "fa_burns_01",
     "category": "burns",
-    "title": "Burns",
-    "title_hi": "जलना",
+    "title": "Severe Burns",
+    "title_hi": "गंभीर जलन",
     "steps": [
-      "Remove victim from source of burn immediately",
-      "Cool the burn with running cool (not cold) water for 20 minutes",
-      "Do NOT use ice, butter, toothpaste, or any home remedy",
-      "Remove jewelry/clothing near burn area BEFORE swelling starts",
-      "Cover with clean non-fluffy cloth (cling film if available)",
-      "Do NOT burst blisters — risk of infection",
-      "For chemical burns: brush off dry chemical first, then flush with water",
-      "For electrical burns: ensure power is OFF before touching victim"
+      "1. Ensure safety for both you and the victim. Remove the person from the source of the burn.",
+      "2. For electrical burns, make sure the power source is turned off before touching the victim.",
+      "3. Cool the burn by holding the area under cool (not cold) running water for at least 10-20 minutes.",
+      "4. Remove rings, tight items, or restrictive clothing from the burned area quickly before it swells.",
+      "5. Do NOT remove burnt clothing that is stuck to the skin.",
+      "6. Do NOT apply ice, butter, ointments, or any home remedies to severe burns.",
+      "7. Cover the burn loosely with a sterile, non-fluffy dressing or cling film to prevent infection.",
+      "8. Keep the person warm to prevent shock, but avoid keeping the burned area too warm."
     ],
     "steps_hi": [
-      "जलन के स्रोत से दूर हटाएं",
-      "ठंडे पानी से 20 मिनट धोएं — बर्फ नहीं",
-      "मक्खन, टूथपेस्ट, घरेलू उपाय न लगाएं",
-      "छाले न फोड़ें",
-      "साफ कपड़े से ढकें"
+      "1. अपने और पीड़ित दोनों के लिए सुरक्षा सुनिश्चित करें। व्यक्ति को जलने के स्रोत से हटा दें।",
+      "2. बिजली के जलने के लिए, पीड़ित को छूने से पहले सुनिश्चित करें कि शक्ति स्रोत बंद है।",
+      "3. कम से कम 10-20 मिनट के लिए ठंडे (ठंडे नहीं) बहते पानी के नीचे क्षेत्र को पकड़कर जलन को ठंडा करें।",
+      "4. जलने वाले क्षेत्र से अंगूठियां, तंग वस्तुएं, या प्रतिबंधात्मक कपड़े जल्दी से हटा दें, इससे पहले कि वह सूज जाए।",
+      "5. त्वचा से चिपके हुए जले हुए कपड़े न हटाएं।",
+      "6. गंभीर जलन पर बर्फ, मक्खन, मलहम, या कोई घरेलू उपचार न लगाएं।",
+      "7. संक्रमण को रोकने के लिए जलन को एक बाँझ, गैर-शराबी ड्रेसिंग या क्लिंग फिल्म के साथ ढीले ढंग से कवर करें।",
+      "8. सदमे को रोकने के लिए व्यक्ति को गर्म रखें, लेकिन जले हुए क्षेत्र को बहुत गर्म रखने से बचें।"
     ],
-    "urgency_note": "Face/hands/genitals burns, or burns >10% body area = call 108.",
-    "requires_ambulance": false
+    "urgency_note": "Do not break blisters or apply ice to the burn.",
+    "requires_ambulance": true
   },
   {
-    "id": "6",
+    "id": "fa_choking_01",
     "category": "choking",
     "title": "Choking",
-    "title_hi": "गला घुटना",
+    "title_hi": "दम घुटना",
     "steps": [
-      "Ask victim: 'Are you choking?' — if they can speak/cough, encourage coughing",
-      "If victim cannot cough/speak: stand behind them, arms around waist",
-      "Make fist with one hand — place thumb side against abdomen, above navel",
-      "Cover fist with other hand — give 5 quick upward thrusts (Heimlich)",
-      "Alternate: 5 firm back blows between shoulder blades",
-      "Repeat back blows + abdominal thrusts until object is expelled",
-      "For infants: face-down on forearm, 5 back blows then 5 chest thrusts",
-      "If victim becomes unconscious: start CPR — check mouth before breaths"
+      "1. Ask the person, 'Are you choking?' If they can cough forcefully or speak, encourage them to keep coughing.",
+      "2. If the person cannot breathe, cough, or speak, stand behind them.",
+      "3. Give 5 back blows: lean the person forward and strike them 5 times between the shoulder blades with the heel of your hand.",
+      "4. Give 5 abdominal thrusts (Heimlich maneuver): place your fist above their navel, grab it with your other hand, and pull inward and upward 5 times.",
+      "5. Alternate between 5 back blows and 5 abdominal thrusts until the blockage is dislodged.",
+      "6. If the person becomes unconscious, lower them to the ground and call for emergency help.",
+      "7. Begin CPR starting with chest compressions. Look in the mouth before giving rescue breaths.",
+      "8. Only remove an object from the mouth if you can clearly see it and easily sweep it out with your finger."
     ],
     "steps_hi": [
-      "पीड़ित से पूछें — क्या आप चोक हो रहे हैं?",
-      "यदि नहीं बोल सकते — पीछे खड़े हों",
-      "मुट्ठी नाभि के ऊपर रखें",
-      "5 बार ऊपर की ओर जोर से दबाएं",
-      "5 बार पीठ पर मारें",
-      "बारी-बारी दोहराएं"
+      "1. व्यक्ति से पूछें, 'क्या आपका दम घुट रहा है?' यदि वे जोर से खांस सकते हैं या बोल सकते हैं, तो उन्हें खांसते रहने के लिए प्रोत्साहित करें।",
+      "2. यदि व्यक्ति सांस नहीं ले सकता, खांस नहीं सकता, या बोल नहीं सकता, तो उसके पीछे खड़े हों।",
+      "3. 5 पीठ पर वार करें: व्यक्ति को आगे की ओर झुकाएं और अपने हाथ की एड़ी से कंधे के ब्लेड के बीच 5 बार प्रहार करें।",
+      "4. 5 पेट के जोर (हीमलिच पैंतरेबाज़ी) दें: अपनी मुट्ठी को उनकी नाभि के ऊपर रखें, इसे अपने दूसरे हाथ से पकड़ें, और 5 बार अंदर और ऊपर की ओर खींचें।",
+      "5. 5 पीठ के वार और 5 पेट के जोर के बीच वैकल्पिक रूप से तब तक करें जब तक कि रुकावट दूर न हो जाए।",
+      "6. यदि व्यक्ति बेहोश हो जाता है, तो उसे जमीन पर उतारें और आपातकालीन सहायता के लिए कॉल करें।",
+      "7. छाती के संकुचन के साथ शुरू होने वाला सीपीआर शुरू करें। बचाव सांसें देने से पहले मुंह में देखें।",
+      "8. केवल तभी मुंह से किसी वस्तु को हटा दें जब आप उसे स्पष्ट रूप से देख सकें और आसानी से अपनी उंगली से बाहर निकाल सकें।"
     ],
-    "urgency_note": "If victim turns blue or loses consciousness — call 108 and start CPR.",
-    "requires_ambulance": false
-  },
-  {
-    "id": "7",
-    "category": "shock",
-    "title": "Shock",
-    "title_hi": "शॉक (Shock)",
-    "steps": [
-      "Lay victim flat on their back — do NOT let them sit or stand",
-      "Raise legs 20-30 cm unless head, neck, or spinal injury suspected",
-      "Do NOT raise legs if breathing is difficult",
-      "Keep victim warm — cover with blanket, jacket, or newspaper",
-      "Do NOT give food, drink, or medication",
-      "Loosen tight clothing — belt, collar, shoes",
-      "Call 108 — shock is life-threatening if untreated",
-      "Reassure victim — talk calmly, stay present"
-    ],
-    "steps_hi": [
-      "पीड़ित को सपाट लिटाएं",
-      "पैर 20-30 सेमी ऊपर उठाएं",
-      "गर्म रखें — कंबल या कपड़े से ढकें",
-      "खाना-पानी न दें",
-      "ढीले कपड़े करें",
-      "108 पर कॉल करें"
-    ],
-    "urgency_note": "Shock can be fatal. Call 108 and keep victim lying flat.",
-    "requires_ambulance": true
-  },
-  {
-    "id": "8",
-    "category": "spinal_injury",
-    "title": "Spinal Injury",
-    "title_hi": "रीढ़ की हड्डी की चोट",
-    "steps": [
-      "Do NOT move the victim — spinal movement can cause permanent paralysis",
-      "Call 108 immediately — this is a medical emergency",
-      "Keep victim's head and neck perfectly still in alignment",
-      "If you must move (fire, drowning): keep head, neck, spine in line",
-      "Place your hands on both sides of their head to stabilize",
-      "If unconscious and not breathing: airway takes priority — jaw thrust, NOT head tilt",
-      "Keep victim warm and calm — do not leave them",
-      "Wait for trained emergency responders to move the victim"
-    ],
-    "steps_hi": [
-      "पीड़ित को बिल्कुल न हिलाएं",
-      "तुरंत 108 पर कॉल करें",
-      "सिर और गर्दन बिल्कुल स्थिर रखें",
-      "अगर हिलाना जरूरी हो — सिर, गर्दन, रीढ़ एक सीध में रखें",
-      "प्रशिक्षित मदद का इंतजार करें"
-    ],
-    "urgency_note": "ANY movement of the spine can cause permanent paralysis. Call 108.",
+    "urgency_note": "Act quickly to dislodge the blockage.",
     "requires_ambulance": true
   }
 ]
